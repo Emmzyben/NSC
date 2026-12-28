@@ -11,7 +11,7 @@ export default function Navbar() {
         <nav className="navbar navbar-expand-lg navbar-dark bg-white py-3 px-4">
           <Link to="/" className="navbar-brand p-0">
             <h1 className="text-primary m-0">
-              <i className="fas fa-donate me-3"></i>NSE
+              NSE
             </h1>
           </Link>
           <button
@@ -68,10 +68,10 @@ export default function Navbar() {
             </div>
             <div className="d-flex align-items-center flex-nowrap pt-xl-0">
               <Link
-                to="/contact"
+                to="/sign-in"
                 className="btn btn-primary rounded-pill text-white py-2 px-4 ms-2 flex-wrap flex-sm-shrink-0"
               >
-                Start Investing
+                Sign In
               </Link>
             </div>
           </div>

@@ -1,3 +1,4 @@
+import InvestmentPackagesSection from "../components/InvestmentPackagesSection";
 import { Link } from "react-router-dom";
 export default function HomePage() {
     return (
@@ -17,8 +18,8 @@ export default function HomePage() {
                             <h1 className="display-1 text-capitalize text-white mb-4 fadeInUp animate__animated" data-animation="fadeInUp" data-delay="1.3s" style={{ animationDelay: "1.3s" }}>Build Lasting Financial Growth With Discipline.</h1>
                             <p className="mb-5 fs-5 fadeInUp animate__animated" data-animation="fadeInUp" data-delay="1.5s" style={{ animationDelay: "1.5s" }}>A trusted financial platform designed to help you grow your capital through structured strategies, transparent reporting, and consistent returns.
                             </p>
-                            <a className="btn btn-primary rounded-pill py-3 px-5 mb-4 me-4 fadeInUp animate__animated" data-animation="fadeInUp" data-delay="1.5s" style={{ animationDelay: "1.7s" }} href="#">Apply Now</a>
-                            <a className="btn btn-dark rounded-pill py-3 px-5 mb-4 fadeInUp animate__animated" data-animation="fadeInUp" data-delay="1.5s" style={{ animationDelay: "1.7s" }} href="#">Get Started</a>
+                            <Link className="btn btn-primary rounded-pill py-3 px-5 mb-4 me-4 fadeInUp animate__animated" data-animation="fadeInUp" data-delay="1.5s" style={{ animationDelay: "1.7s" }} to="/sign-up">Apply Now</Link>
+                            <Link className="btn btn-dark rounded-pill py-3 px-5 mb-4 fadeInUp animate__animated" data-animation="fadeInUp" data-delay="1.5s" style={{ animationDelay: "1.7s" }} to="/packages">Get Started</Link>
                         </div>
                     </div>
                 </div>
@@ -31,8 +32,8 @@ export default function HomePage() {
                             <h1 className="display-1 text-capitalize text-white mb-4">Smart Wealth Building Made Simple &amp; Transparent.</h1>
                             <p className="mb-5 fs-5">Choose from our Silver, Gold, or Diamond tiers and let our experienced team put your capital to work with clarity and purpose.
                             </p>
-                            <a className="btn btn-primary rounded-pill py-3 px-5 mb-4 me-4" href="#">Apply Now</a>
-                            <a className="btn btn-dark rounded-pill py-3 px-5 mb-4" href="#">Get Started</a>
+                            <Link className="btn btn-primary rounded-pill py-3 px-5 mb-4 me-4" to="/sign-up">Apply Now</Link>
+                            <Link className="btn btn-dark rounded-pill py-3 px-5 mb-4" to="/packages">Get Started</Link>
                         </div>
                     </div>
                 </div>
@@ -45,8 +46,8 @@ export default function HomePage() {
                             <h1 className="display-1 text-capitalize text-white mb-4">Your Trusted Partner in Long-Term Financial Growth.</h1>
                             <p className="mb-5 fs-5">Grow effortlessly with institutional-grade security, real-time performance tracking, and dedicated portfolio stewardship.
                             </p>
-                            <a className="btn btn-primary rounded-pill py-3 px-5 mb-4 me-4" href="#">Apply Now</a>
-                            <a className="btn btn-dark rounded-pill py-3 px-5 mb-4" href="#">Get Started</a>
+                            <Link className="btn btn-primary rounded-pill py-3 px-5 mb-4 me-4" to="/sign-up">Apply Now</Link>
+                            <Link className="btn btn-dark rounded-pill py-3 px-5 mb-4" to="/packages">Get Started</Link>
                         </div>
                     </div>
                 </div>
@@ -207,67 +208,7 @@ export default function HomePage() {
             {/* Services End */}
 
 
-            {/* Pricing Start */}
-            <div className="container-fluid py-5">
-                <div className="container py-5">
-                    <div className="text-center mx-auto pb-5" style={{ maxWidth: "800px" }}>
-                        <h4 className="text-primary">Investment Packages</h4>
-                        <h1 className="display-4">Choose Your Investment Package</h1>
-                    </div>
-                    <div className="row g-4 justify-content-center">
-                        <div className="col-md-6 col-lg-4">
-                            <div className="bg-light rounded p-5 h-100 d-flex flex-column">
-                                <div className="border-bottom pb-4 mb-4">
-                                    <h4 className="text-primary mb-1">Silver</h4>
-                                    <h1 className="display-5 mb-0">5%</h1>
-                                    <small className="text-uppercase text-muted fw-bold">Daily Interest</small>
-                                </div>
-                                <div className="mb-4 flex-grow-1">
-                                    <p className="mb-2 d-flex justify-content-between"><span>Minimum Amount</span><strong>USD 1,000</strong></p>
-                                    <p className="mb-2 d-flex justify-content-between"><span>Interval Type</span><strong>Partial</strong></p>
-                                    <p className="mb-2 d-flex justify-content-between"><span>Get Interest Every</span><strong>1 Day</strong></p>
-                                    <p className="mb-0 d-flex justify-content-between"><span>Duration</span><strong>1 Month</strong></p>
-                                </div>
-                                <a href="#" className="btn btn-primary rounded-pill py-3 px-5 mt-auto">Get Started</a>
-                            </div>
-                        </div>
-                        <div className="col-md-6 col-lg-4">
-                            <div className="bg-dark text-white rounded p-5 h-100 d-flex flex-column position-relative">
-                                <span className="badge bg-primary rounded-pill position-absolute top-0 end-0 m-3 px-3 py-2">Most Popular</span>
-                                <div className="border-bottom border-secondary pb-4 mb-4">
-                                    <h4 className="text-primary mb-1">Gold</h4>
-                                    <h1 className="display-5 text-white mb-0">15%</h1>
-                                    <small className="text-uppercase text-light fw-bold">Daily Interest</small>
-                                </div>
-                                <div className="mb-4 flex-grow-1">
-                                    <p className="mb-2 d-flex justify-content-between"><span>Minimum Amount</span><strong>USD 10,000</strong></p>
-                                    <p className="mb-2 d-flex justify-content-between"><span>Interval Type</span><strong>Fixed</strong></p>
-                                    <p className="mb-2 d-flex justify-content-between"><span>Get Interest Every</span><strong>1 Day</strong></p>
-                                    <p className="mb-0 d-flex justify-content-between"><span>Duration</span><strong>1 Month</strong></p>
-                                </div>
-                                <a href="#" className="btn btn-primary rounded-pill py-3 px-5 mt-auto">Get Started</a>
-                            </div>
-                        </div>
-                        <div className="col-md-6 col-lg-4">
-                            <div className="bg-light rounded p-5 h-100 d-flex flex-column">
-                                <div className="border-bottom pb-4 mb-4">
-                                    <h4 className="text-primary mb-1">Diamond</h4>
-                                    <h1 className="display-5 mb-0">25%</h1>
-                                    <small className="text-uppercase text-muted fw-bold">Daily Interest</small>
-                                </div>
-                                <div className="mb-4 flex-grow-1">
-                                    <p className="mb-2 d-flex justify-content-between"><span>Minimum Amount</span><strong>USD 25,000</strong></p>
-                                    <p className="mb-2 d-flex justify-content-between"><span>Interval Type</span><strong>Fixed</strong></p>
-                                    <p className="mb-2 d-flex justify-content-between"><span>Get Interest Every</span><strong>1 Day</strong></p>
-                                    <p className="mb-0 d-flex justify-content-between"><span>Duration</span><strong>1 Month</strong></p>
-                                </div>
-                                <a href="#" className="btn btn-primary rounded-pill py-3 px-5 mt-auto">Get Started</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            {/* Pricing End */}
+            <InvestmentPackagesSection />
 
 
 
@@ -282,7 +223,7 @@ export default function HomePage() {
                                 <h4 className="text-primary">Our Feedbacks </h4>
                                 <h1 className="display-4 mb-4">Clients are Talking</h1>
                                 <p className="mb-4">Hear from members who trust our disciplined approach to building steady, long-term financial growth.</p>
-                                <a className="btn btn-primary rounded-pill text-white py-3 px-5" href="#">Get Started <i className="fas fa-arrow-right ms-2"></i></a>
+                                <Link className="btn btn-primary rounded-pill text-white py-3 px-5" to="/sign-up">Get Started <i className="fas fa-arrow-right ms-2"></i></Link>
                             </div>
                         </div>
                         <div className="col-xl-8">
@@ -407,7 +348,7 @@ export default function HomePage() {
                         <div className="col-lg-6 wow fadeInRight" data-wow-delay="0.3s">
                             <div className="faq-img RotateMoveRight rounded">
                                 <img src="/img/faq-img.jpg" className="img-fluid rounded w-100" alt="Image" />
-                                <a className="faq-btn btn btn-primary rounded-pill text-white py-3 px-5" href="#">Get Started <i className="fas fa-arrow-right ms-2"></i></a>
+                                <Link className="faq-btn btn btn-primary rounded-pill text-white py-3 px-5" to="/contact">Get Started <i className="fas fa-arrow-right ms-2"></i></Link>
                             </div>
                         </div>
                     </div>

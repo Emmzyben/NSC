@@ -43,16 +43,13 @@ export default function Footer() {
               <div className="footer-item d-flex flex-column">
                 <h4 className="text-white mb-4">Contact Info</h4>
                 <span className="text-body mb-2">
-                  <i className="fa fa-map-marker-alt me-2"></i> 123 Wall Street,
-                  New York, USA
+                  <i className="fa fa-map-marker-alt me-2"></i>New York, USA
                 </span>
                 <a href="mailto:support@nse-platform.com">
                   <i className="fas fa-envelope me-2"></i>{' '}
                   support@nse-platform.com
                 </a>
-                <a href="tel:+01234567890" className="mb-3">
-                  <i className="fas fa-phone me-2"></i> +012 345 67890
-                </a>
+
               </div>
             </div>
           </div>
