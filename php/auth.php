@@ -248,12 +248,13 @@ function verifyPasswordResetCode(PDO $pdo, int $userId, string $code): ?string
         WHERE user_id = :user_id 
         AND reset_code = :code 
         AND used_at IS NULL 
-        AND expires_at > NOW() 
+        AND expires_at > :now 
         LIMIT 1
     ');
     $stmt->execute([
         ':user_id' => $userId,
         ':code' => trim($code),
+        ':now' => date('Y-m-d H:i:s'),
     ]);
     
     $result = $stmt->fetch();
@@ -268,12 +269,13 @@ function resetPassword(PDO $pdo, int $userId, string $token, string $newPassword
         WHERE user_id = :user_id 
         AND reset_token = :token 
         AND used_at IS NULL 
-        AND expires_at > NOW() 
+        AND expires_at > :now 
         LIMIT 1
     ');
     $stmt->execute([
         ':user_id' => $userId,
         ':token' => $token,
+        ':now' => date('Y-m-d H:i:s'),
     ]);
     
     $result = $stmt->fetch();

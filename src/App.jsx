@@ -5,6 +5,7 @@ import ProtectedRoute from './components/ProtectedRoute';
 
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
+import TermsPage from './pages/TermsPage';
 import ServicePage from './pages/ServicePage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import PackagesPage from './pages/PackagesPage';
@@ -49,6 +50,7 @@ export default function App() {
         {/* Public & Auth Routes */}
         <Route path="/" element={<Layout><HomePage /></Layout>} />
         <Route path="/about" element={<Layout><AboutPage /></Layout>} />
+        <Route path="/terms" element={<Layout><TermsPage /></Layout>} />
         <Route path="/service" element={<Layout><ServicePage /></Layout>} />
         <Route path="/service/:slug" element={<Layout><ServiceDetailPage /></Layout>} />
         <Route path="/packages" element={<Layout><PackagesPage /></Layout>} />

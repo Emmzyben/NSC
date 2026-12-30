@@ -1,5 +1,5 @@
 const API_BASE_URL =
-  import.meta.env.VITE_API_URL || 'http://localhost/NSE/php/api.php';
+  import.meta.env.API_URL;
 
 const TOKEN_KEY = 'nse_auth_token';
 const USER_KEY = 'nse_current_user';
@@ -37,7 +37,7 @@ export function clearAuth() {
 export function getImageUrl(path) {
   if (!path) return '';
   if (path.startsWith('http://') || path.startsWith('https://')) return path;
-  const base = API_BASE_URL.replace(/\/php\/api\.php.*$/, '');
+  const base = API_BASE_URL.replace(/(\/php)?\/api\.php.*$/, '');
   return `${base}/${path.replace(/^\/+/, '')}`;
 }
 

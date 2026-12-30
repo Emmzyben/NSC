@@ -109,11 +109,11 @@
    PROFILE CARD
    ============================================================ */
 .profile-card {
-    background: #f8f9fa;
+    background: transparent;
     border-radius: 12px;
     padding: 16px;
     margin: 0 16px 16px;
-    border: 1px solid #e5e4e7;
+    border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .profile-card .avatar {

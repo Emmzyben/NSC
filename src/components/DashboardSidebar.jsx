@@ -72,8 +72,8 @@ const DashboardSidebar = ({ isOpen, onClose }) => {
                         )}
                     </div>
                     <div>
-                        <h6 className="mb-0 text-dark fw-bold">{fullName}</h6>
-                        <small className="text-muted" style={{ fontSize: '0.75rem' }}>ID: {user?.account_number || 'N/A'}</small>
+                        <h6 className="mb-0 text-white fw-bold">{fullName}</h6>
+                        <small className="text-white-50" style={{ fontSize: '0.75rem' }}>ID: {user?.account_number || 'N/A'}</small>
                     </div>
                 </div>
                 {!Number(user?.kyc_verified) && (

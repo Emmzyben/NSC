@@ -1,4 +1,7 @@
 <?php
+header('Access-Control-Allow-Origin: *');
+header('Access-Control-Allow-Methods: GET, POST, PUT, PATCH, DELETE, OPTIONS');
+header('Access-Control-Allow-Headers: Content-Type, Authorization, X-Auth-Token, X-Requested-With');
 header('Content-Type: application/json; charset=utf-8');
 
 if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
@@ -1499,7 +1502,7 @@ switch ($action) {
                 sendJson(['success' => false, 'message' => 'Only JPEG, PNG, GIF, and WebP images are allowed. Detected: ' . $mime], 400);
             }
 
-            $uploadDir = __DIR__ . '/../uploads/profiles';
+            $uploadDir = __DIR__ . '/uploads/profiles';
             if (!is_dir($uploadDir)) {
                 if (!mkdir($uploadDir, 0777, true)) {
                     sendJson(['success' => false, 'message' => 'Failed to create upload directory.'], 500);
@@ -1547,9 +1550,20 @@ switch ($action) {
             sendJson(['success' => false, 'message' => 'Method not allowed.'], 405);
         }
         
-        $user = requireAuth();
         $input = readJsonBody();
-        $verificationCode = trim((string) ($input['verification_code'] ?? ''));
+        $email = normalizeEmail((string) ($input['email'] ?? ''));
+        $verificationCode = trim((string) ($input['verification_code'] ?? $input['code'] ?? ''));
+
+        if ($email !== '') {
+            $userStmt = $pdo->prepare('SELECT * FROM users WHERE email = :email LIMIT 1');
+            $userStmt->execute([':email' => $email]);
+            $user = $userStmt->fetch();
+            if (!$user) {
+                sendJson(['success' => false, 'message' => 'User not found.'], 404);
+            }
+        } else {
+            $user = requireAuth();
+        }
         
         if ($verificationCode === '') {
             sendJson(['success' => false, 'message' => 'Verification code is required.'], 400);
@@ -1619,7 +1633,7 @@ switch ($action) {
         }
         $input = readJsonBody();
         $email = normalizeEmail((string) ($input['email'] ?? ''));
-        $resetCode = trim((string) ($input['reset_code'] ?? ''));
+        $resetCode = trim((string) ($input['reset_code'] ?? $input['code'] ?? ''));
         if ($email === '' || $resetCode === '') {
             sendJson(['success' => false, 'message' => 'Email and reset code are required.'], 400);
         }
@@ -1643,9 +1657,10 @@ switch ($action) {
         $input = readJsonBody();
         $email = normalizeEmail((string) ($input['email'] ?? ''));
         $resetToken = trim((string) ($input['reset_token'] ?? ''));
-        $newPassword = (string) ($input['new_password'] ?? '');
-        $confirmPassword = (string) ($input['confirm_password'] ?? '');
-        if ($email === '' || $resetToken === '' || $newPassword === '') {
+        $resetCode = trim((string) ($input['reset_code'] ?? $input['code'] ?? ''));
+        $newPassword = (string) ($input['new_password'] ?? $input['password'] ?? '');
+        $confirmPassword = (string) ($input['confirm_password'] ?? $newPassword);
+        if ($email === '' || ($resetToken === '' && $resetCode === '') || $newPassword === '') {
             sendJson(['success' => false, 'message' => 'Email, reset token, and new password are required.'], 400);
         }
         if ($newPassword !== $confirmPassword) {
@@ -1655,6 +1670,17 @@ switch ($action) {
             sendJson(['success' => false, 'message' => 'Password must be at least 8 characters long.'], 400);
         }
         $userStmt = $pdo->prepare('SELECT id FROM users WHERE email = :email LIMIT 1');
+        $userStmt->execute([':email' => $email]);
+        $foundUser = $userStmt->fetch();
+        if (!$foundUser) {
+            sendJson(['success' => false, 'message' => 'Invalid email or reset token.'], 401);
+        }
+        if ($resetToken === '' && $resetCode !== '') {
+            $resetToken = (string) (verifyPasswordResetCode($pdo, (int) $foundUser['id'], $resetCode) ?? '');
+        }
+        if ($resetToken === '') {
+            sendJson(['success' => false, 'message' => 'Invalid or expired reset code.'], 401);
+        }
         $userStmt->execute([':email' => $email]);
         $foundUser = $userStmt->fetch();
         if (!$foundUser) {
