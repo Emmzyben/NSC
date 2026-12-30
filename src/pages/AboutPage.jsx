@@ -19,7 +19,7 @@ export default function AboutPage() {
                 <div className="col-lg-6 col-xl-7 wow fadeInRight" data-wow-delay="0.3s">
                     <h4 className="text-primary">About Us</h4>
                     <h1 className="display-5 mb-4">A Modern Platform for Disciplined Financial Growth.</h1>
-                    <p className="text ps-4 mb-4">NSE (Neural Stocks and EV/Shares) helps individuals and organizations put their money to work wisely. With a focus on capital preservation, disciplined risk management, and steady returns, we make long-term wealth building accessible, transparent, and secure.
+                    <p className="text ps-4 mb-4">White Park Capitals helps individuals and organizations put their money to work wisely. With a focus on capital preservation, disciplined risk management, and steady returns, we make long-term wealth building accessible, transparent, and secure.
                     </p>
                     <div className="row g-4 justify-content-between mb-5">
                         <div className="col-lg-6 col-xl-5">
@@ -106,16 +106,16 @@ export default function AboutPage() {
             <h4 className="text-primary">Our History</h4>
             <h1 className="display-5 mb-4">A Brief History About Us</h1>
             <p className="mb-3">
-              NSE (Neural Stocks and EV/Shares) was founded in 2012 by a group of forward-thinking entrepreneurs who saw the need for accessible, disciplined financial growth opportunities for individuals and growing businesses. They believed that by providing structured wealth-building tools and transparent financial services, they could empower people to build lasting economic stability.
+              White Park Capitals was founded in 2012 by a group of forward-thinking entrepreneurs who saw the need for accessible, disciplined financial growth opportunities for individuals and growing businesses. They believed that by providing structured wealth-building tools and transparent financial services, they could empower people to build lasting economic stability.
             </p>
             <p className="mb-3">
-              In the early days, NSE focused on helping local entrepreneurs and everyday savers put their capital to work wisely. Demand grew rapidly, leading to expanded operations and a broader suite of financial solutions—from managed portfolios and savings tools to seamless digital transfers.
+              In the early days, White Park Capitals focused on helping local entrepreneurs and everyday savers put their capital to work wisely. Demand grew rapidly, leading to expanded operations and a broader suite of financial solutions—from managed portfolios and savings tools to seamless digital transfers.
             </p>
             <p className="mb-3">
-              In 2013, NSE secured backing from a major venture capital firm, enabling us to scale our technology and expand into international markets. By 2015, NSE had become a trusted global platform serving thousands of members worldwide.
+              In 2013, White Park Capitals secured backing from a major venture capital firm, enabling us to scale our technology and expand into international markets. By 2015, White Park Capitals had become a trusted global platform serving thousands of members worldwide.
             </p>
             <p className="mb-0">
-              Throughout our history, NSE has remained guided by our commitment to financial discipline, transparency, and empowering our members to grow their capital with confidence.
+              Throughout our history, White Park Capitals has remained guided by our commitment to financial discipline, transparency, and empowering our members to grow their capital with confidence.
             </p>
           </div>
         </div>
@@ -125,7 +125,7 @@ export default function AboutPage() {
             <div className="bg-light rounded p-4 h-100">
               <h4 className="text-primary mb-3"><i className="fas fa-bullseye me-2"></i>Our Mission</h4>
               <p className="mb-0">
-                The goal of NSE is to provide our members with a unique, safe, and secure platform for financial growth and fintech transactions. We use cutting-edge infrastructure designed to make managing and growing your capital simple and convenient.
+                The goal of White Park Capitals is to provide our members with a unique, safe, and secure platform for financial growth and fintech transactions. We use cutting-edge infrastructure designed to make managing and growing your capital simple and convenient.
               </p>
             </div>
           </div>
@@ -133,7 +133,7 @@ export default function AboutPage() {
             <div className="bg-light rounded p-4 h-100">
               <h4 className="text-primary mb-3"><i className="fas fa-eye me-2"></i>Our Vision</h4>
               <p className="mb-0">
-                We continually expand our technical capabilities and financial expertise using the latest fintech innovations. NSE envisions extending our reach to members across every region, country, and continent.
+                We continually expand our technical capabilities and financial expertise using the latest fintech innovations. White Park Capitals envisions extending our reach to members across every region, country, and continent.
               </p>
             </div>
           </div>

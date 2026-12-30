@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, UploadCloud, CheckCircle2 } from 'lucide-react';
 import { apiRequest, getAuthToken, getCurrentUser, setCurrentUser } from '../../lib/api';
 
-const KYC_STORAGE_KEY = 'bluecrest_kyc_submitted';
+const KYC_STORAGE_KEY = 'White Park Capitals_kyc_submitted';
 
 const KYCPage = () => {
     const navigate = useNavigate();

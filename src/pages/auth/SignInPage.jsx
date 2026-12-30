@@ -39,7 +39,7 @@ export default function SignInPage() {
                 alt="Sign In"
                 className="w-100 h-100" style={{ objectFit: "cover" }} />
             <div className="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center p-5 text-white" style={{ backgroundColor: "rgba(0, 0, 0, 0.55)" }}>
-              <h2 className="text-white mb-3">NSE (Neural Stocks and EV/Shares)</h2>
+              <h2 className="text-white mb-3">White Park Capitals</h2>
               <p className="fs-5 mb-0">Build lasting financial growth with discipline, transparent reporting, and institutional-grade security.</p>
             </div>
           </div>
@@ -47,7 +47,7 @@ export default function SignInPage() {
             <div className="w-100" style={{ maxWidth: "480px" }}>
                 <h3 className="text-primary mb-2">Welcome Back</h3>
                 <p className="text-muted mb-4">
-                  Sign in to access your NSE portfolio and dashboard.
+                  Sign in to access your White Park Capitals portfolio and dashboard.
                 </p>
                 {error && <div className="alert alert-danger">{error}</div>}
                 <form onSubmit={handleSubmit}>

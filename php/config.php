@@ -13,7 +13,7 @@ $DB_HOST = getenv('DB_HOST') ?: 'localhost';
 $DB_NAME = getenv('DB_NAME') ?: 'finora';
 $DB_USER = getenv('DB_USER') ?: 'root';
 $DB_PASS = getenv('DB_PASS') ?: '';
-$APP_NAME = 'NSE';
+$APP_NAME = 'White Park Capitals';
 $JWT_TTL = 86400;
 
 return [

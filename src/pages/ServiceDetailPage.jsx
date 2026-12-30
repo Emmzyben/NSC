@@ -8,7 +8,7 @@ const SERVICES_DATA = {
     icon: "fas fa-rocket",
     image: "/img/service-1.jpg",
     overview:
-      "SpaceX is one of the world's most valuable private aerospace and satellite-internet companies. Through NSE, members gain structured exposure to SpaceX shares without needing institutional minimums.",
+      "SpaceX is one of the world's most valuable private aerospace and satellite-internet companies. Through White Park Capitals, members gain structured exposure to SpaceX shares without needing institutional minimums.",
     highlights: [
       "Direct exposure to leading private aerospace and Starlink growth.",
       "Structured for long-term capital appreciation with transparent reporting.",
@@ -111,7 +111,7 @@ export default function ServiceDetailPage() {
               <div className="bg-light rounded p-4 h-100">
                 <h3 className="text-primary mb-3">01. Create Your Account</h3>
                 <p className="mb-0">
-                  Sign up on NSE in minutes and complete your profile to unlock
+                  Sign up on White Park Capitals in minutes and complete your profile to unlock
                   full platform access.
                 </p>
               </div>

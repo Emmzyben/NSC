@@ -10,9 +10,11 @@ export default function Navbar() {
       <div className="container px-0">
         <nav className="navbar navbar-expand-lg navbar-dark bg-white py-3 px-4">
           <Link to="/" className="navbar-brand p-0">
-            <h1 className="text-primary m-0">
-              NSE
-            </h1>
+            <img
+              src="/img/Logo.png"
+              alt="White Park Capitals"
+              style={{ height: '64px', width: 'auto' }}
+            />
           </Link>
           <button
             className="navbar-toggler"

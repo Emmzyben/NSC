@@ -6,19 +6,19 @@ require_once __DIR__ . '/send_email.php';
 class EmailService {
 
     public function sendVerificationEmail($toEmail, $toName, $verificationCode) {
-        $subject     = 'Verify Your Bluecrest Trust Account';
+        $subject     = 'Verify Your White Park Capitals Account';
         $htmlContent = $this->getVerificationEmailTemplate($toName, $verificationCode);
         return $this->send($toEmail, $toName, $subject, $htmlContent);
     }
 
     public function sendPasswordResetEmail($toEmail, $toName, $resetCode) {
-        $subject     = 'Reset Your Bluecrest Trust Password';
+        $subject     = 'Reset Your White Park Capitals Password';
         $htmlContent = $this->getPasswordResetEmailTemplate($toName, $resetCode);
         return $this->send($toEmail, $toName, $subject, $htmlContent);
     }
 
     public function sendWelcomeEmail($toEmail, $toName) {
-        $subject     = 'Welcome to Bluecrest Trust';
+        $subject     = 'Welcome to White Park Capitals';
         $htmlContent = $this->getWelcomeEmailTemplate($toName);
         return $this->send($toEmail, $toName, $subject, $htmlContent);
     }
@@ -68,16 +68,16 @@ class EmailService {
                 </div>
                 <div class="content">
                     <p>Hi $name,</p>
-                    <p>Thank you for signing up with Bluecrest Trust! To complete your registration, please verify your email address using the code below:</p>
+                    <p>Thank you for signing up with White Park Capitals! To complete your registration, please verify your email address using the code below:</p>
                     <div class="code-box">
                         <div class="code">$code</div>
                     </div>
                     <p>This verification code will expire in 24 hours.</p>
                     <p>If you didn't create this account, you can safely ignore this email.</p>
-                    <p>Best regards,<br>The Bluecrest Trust Team</p>
+                    <p>Best regards,<br>The White Park Capitals Team</p>
                 </div>
                 <div class="footer">
-                    <p>&copy; 2026 Bluecrest Trust. All rights reserved.</p>
+                    <p>&copy; 2026 White Park Capitals. All rights reserved.</p>
                 </div>
             </div>
         </body>
@@ -115,10 +115,10 @@ class EmailService {
                     <div class="warning">
                         <strong>Security Notice:</strong> If you did not request this, please ignore this email. Your account will remain secure.
                     </div>
-                    <p>Best regards,<br>The Bluecrest Trust Team</p>
+                    <p>Best regards,<br>The White Park Capitals Team</p>
                 </div>
                 <div class="footer">
-                    <p>&copy; 2026 Bluecrest Trust. All rights reserved.</p>
+                    <p>&copy; 2026 White Park Capitals. All rights reserved.</p>
                 </div>
             </div>
         </body>
@@ -142,21 +142,21 @@ class EmailService {
         <body>
             <div class="container">
                 <div class="header">
-                    <h1>Welcome to Bluecrest Trust!</h1>
+                    <h1>Welcome to White Park Capitals!</h1>
                 </div>
                 <div class="content">
                     <p>Hi $name,</p>
-                    <p>Your account has been verified and is now fully active! Welcome to Bluecrest Trust, your trusted financial partner.</p>
+                    <p>Your account has been verified and is now fully active! Welcome to White Park Capitals, your trusted financial partner.</p>
                     <p><strong>You can now:</strong></p>
                     <div class="feature">✓ Make deposits and transfers</div>
                     <div class="feature">✓ Apply for loans and credit</div>
                     <div class="feature">✓ Invest in our plans</div>
                     <div class="feature">✓ Track your transactions</div>
-                    <p>Need help? Visit our <a href="https://bluecresttrust.com/support">support center</a> or reply to this email.</p>
-                    <p>Best regards,<br>The Bluecrest Trust Team</p>
+                    <p>Need help? Visit our <a href="https://White Park Capitalstrust.com/support">support center</a> or reply to this email.</p>
+                    <p>Best regards,<br>The White Park Capitals Team</p>
                 </div>
                 <div class="footer">
-                    <p>&copy; 2026 Bluecrest Trust. All rights reserved.</p>
+                    <p>&copy; 2026 White Park Capitals. All rights reserved.</p>
                 </div>
             </div>
         </body>

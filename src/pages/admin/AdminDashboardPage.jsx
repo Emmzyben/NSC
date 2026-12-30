@@ -437,7 +437,7 @@ const AdminDashboardPage = () => {
                         </div>
                         <div>
                             <div className="fw-bold text-white" style={{ fontSize: '0.95rem', lineHeight: 1.2 }}>
-                                Bluecrest Trust
+                                White Park Capitals
                             </div>
                             <div className="text-secondary" style={{ fontSize: '0.72rem' }}>
                                 Admin Console

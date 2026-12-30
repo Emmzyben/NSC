@@ -236,7 +236,7 @@ const InternationalWirePage = () => {
             <div className="d-flex justify-content-between align-items-center mt-5 pt-3 border-top text-muted small">
                 <div>
 
-                    &copy; 2026 Bluecrest Trust. All rights reserved.
+                    &copy; 2026 White Park Capitals. All rights reserved.
                 </div>
                 <div className="d-flex gap-3">
                     <Link to="/privacy" className="text-muted text-decoration-none">Privacy Policy</Link>

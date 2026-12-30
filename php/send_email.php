@@ -28,7 +28,7 @@ function sendEmail($fullName, $email, $message, $subject)
         $mail->Port = 587;                   // Use 465 for SSL
 
         // Recipients
-        $mail->setFrom('info@crystalsbusinesssolution.com', 'Bluecrest Trust');
+        $mail->setFrom('info@crystalsbusinesssolution.com', 'White Park Capitals');
         $mail->addAddress($email, $fullName);
 
         // Content

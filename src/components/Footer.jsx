@@ -11,9 +11,14 @@ export default function Footer() {
           <div className="row g-5">
             <div className="col-md-6 col-lg-4">
               <div className="footer-item d-flex flex-column">
-                <h4 className="text-white mb-4">NSE</h4>
+                <img
+                  src="/img/Logo.png"
+                  alt="White Park Capitals"
+                  className="mb-3 align-self-start"
+                  style={{ height: '42px', width: 'auto' }}
+                />
                 <p className="mb-3">
-                  NSE (Neural Stocks and EV/Shares) helps individuals and
+                  White Park Capitals helps individuals and
                   organizations build lasting financial growth through
                   disciplined strategies and transparent reporting.
                 </p>
@@ -45,9 +50,9 @@ export default function Footer() {
                 <span className="text-body mb-2">
                   <i className="fa fa-map-marker-alt me-2"></i>New York, USA
                 </span>
-                <a href="mailto:support@nse-platform.com">
+                <a href="mailto:support@White Park Capitals-platform.com">
                   <i className="fas fa-envelope me-2"></i>{' '}
-                  support@nse-platform.com
+                  support@White Park Capitals-platform.com
                 </a>
 
               </div>
@@ -62,7 +67,7 @@ export default function Footer() {
             <div className="col-md-6 text-center text-md-start mb-md-0">
               <span className="text-body">
                 <Link to="/" className="border-bottom text-primary">
-                  <i className="fas fa-copyright text-light me-2"></i>NSE
+                  <i className="fas fa-copyright text-light me-2"></i>White Park Capitals
                   (Neural Stocks and EV/Shares)
                 </Link>
                 , All rights reserved.

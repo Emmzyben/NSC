@@ -68,7 +68,7 @@ export default function HomePage() {
                         <div className="col-lg-6 col-xl-7 wow fadeInRight" data-wow-delay="0.3s">
                             <h4 className="text-primary">About Us</h4>
                             <h1 className="display-5 mb-4">A Modern Platform for Disciplined Financial Growth.</h1>
-                            <p className="text ps-4 mb-4">NSE (Neural Stocks and EV/Shares) helps individuals and organizations put their money to work wisely. With a focus on capital preservation, disciplined risk management, and steady returns, we make long-term wealth building accessible, transparent, and secure.
+                            <p className="text ps-4 mb-4">White Park Capitals helps individuals and organizations put their money to work wisely. With a focus on capital preservation, disciplined risk management, and steady returns, we make long-term wealth building accessible, transparent, and secure.
                             </p>
                             <div className="row g-4 justify-content-between mb-5">
                                 <div className="col-lg-6 col-xl-5">
