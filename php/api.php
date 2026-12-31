@@ -1587,7 +1587,19 @@ switch ($action) {
         if ($method !== 'POST') {
             sendJson(['success' => false, 'message' => 'Method not allowed.'], 405);
         }
-        $user = requireAuth();
+        $input = readJsonBody();
+        $email = normalizeEmail((string) ($input['email'] ?? ''));
+
+        if ($email !== '') {
+            $userStmt = $pdo->prepare('SELECT * FROM users WHERE email = :email LIMIT 1');
+            $userStmt->execute([':email' => $email]);
+            $user = $userStmt->fetch();
+            if (!$user) {
+                sendJson(['success' => false, 'message' => 'User not found.'], 404);
+            }
+        } else {
+            $user = requireAuth();
+        }
         if ($user['email_verified']) {
             sendJson(['success' => false, 'message' => 'Email is already verified.'], 400);
         }
